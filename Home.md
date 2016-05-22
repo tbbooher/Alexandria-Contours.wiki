@@ -31,3 +31,13 @@ Without an expert, I would try to accomplish this by
 ## Data Sources
 
 I've tried to put the shapefiles in the Data directory in this repository, but everything I have is available on [the Alexandria GIS page](https://www.alexandriava.gov/gis/info/default.aspx?id=85234#GISOpenDataPortal) any other data source might be useful. The [Open data portal](http://data.alexgis.opendata.arcgis.com/) is particularly helpful but the [big download](http://www3.alexandriava.gov/data/GIS/) also has a lot of useful information.
+
+I like the LIDAR data set:
+
+Below are links to the files that make up the 2014 USGS CMGP Lidar: Post Sandy, NCR (DC,MD,VA) dataset in an orthometric vertical datum NAVD88 using GEOID12B. This HTML file is here to emulate the access you would have gotten through an ftp site. The files containing geospatial indices, metadata, etc., are listed first, followed by the files. To download in bulk, it is suggested you use a program such as wget (example below). The geospatial index file in shapefile format also has a URL attribute that some GIS programs can use to download files. 
+
+Task Order Spatial Reference System:
+* Horizontal: UTM Zone 18 North, NAD83, Meters
+* Vertical: NAVD88, GEOID12a, Meters
+
+
